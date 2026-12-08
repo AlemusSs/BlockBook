@@ -2,7 +2,7 @@
 
 BlockBook — приложение для заметок, списков, рисунков и работы с идеями на вашем телефоне.
 
-[Скачать APK 0.3.6](https://github.com/AlemusSs/BlockBook/releases/download/v0.3.6/BlockBook_0.3.6_code12.apk) · [Последний выпуск](https://github.com/AlemusSs/BlockBook/releases/latest) · [История выпусков](CHANGELOG.md)
+[Последний выпуск](https://github.com/AlemusSs/BlockBook/releases/latest) · [История выпусков](CHANGELOG.md)
 
 ## Возможности
 
